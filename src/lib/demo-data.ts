@@ -49,8 +49,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Mobile Legends: Bang Bang",
     slug: "mobile-legends",
     category: "mobile",
-    image_url: "/images/games/mobile-legends.svg",
-    banner_url: "/images/games/mobile-legends.svg",
+    image_url: "/images/games/mobile-legends.png",
+    banner_url: "/images/games/mobile-legends.png",
     description: "Game MOBA 5v5 paling populer di Indonesia! Top-up diamond Mobile Legends instan.",
     required_fields: [
       { field_name: "user_id", label: "User ID", placeholder: "Masukkan User ID", type: "text" },
@@ -64,8 +64,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Free Fire",
     slug: "free-fire",
     category: "mobile",
-    image_url: "/images/games/free-fire.svg",
-    banner_url: "/images/games/free-fire.svg",
+    image_url: "/images/games/free-fire.png",
+    banner_url: "/images/games/free-fire.png",
     description: "Battle Royale ringan dan seru! Top-up diamond Free Fire dengan cepat dan aman.",
     required_fields: [
       { field_name: "user_id", label: "User ID", placeholder: "Masukkan User ID", type: "text" },
@@ -78,8 +78,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "PUBG Mobile",
     slug: "pubg-mobile",
     category: "mobile",
-    image_url: "/images/games/pubg-mobile.svg",
-    banner_url: "/images/games/pubg-mobile.svg",
+    image_url: "/images/games/pubg-mobile.png",
+    banner_url: "/images/games/pubg-mobile.png",
     description: "Battle Royale taktis dengan grafis memukau! Top-up UC PUBG Mobile instan.",
     required_fields: [
       { field_name: "user_id", label: "Player ID", placeholder: "Masukkan Player ID", type: "text" },
@@ -92,8 +92,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Roblox",
     slug: "roblox",
     category: "mobile",
-    image_url: "/images/games/roblox.svg",
-    banner_url: "/images/games/roblox.svg",
+    image_url: "/images/games/roblox.png",
+    banner_url: "/images/games/roblox.png",
     description: "Platform game kreatif terpopuler di dunia! Top-up Robux legal dan instan.",
     required_fields: [
       { field_name: "user_id", label: "Username Roblox", placeholder: "Masukkan Username Roblox", type: "text" },
@@ -106,8 +106,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Genshin Impact",
     slug: "genshin-impact",
     category: "pc",
-    image_url: "/images/games/genshin-impact.svg",
-    banner_url: "/images/games/genshin-impact.svg",
+    image_url: "/images/games/genshin-impact.png",
+    banner_url: "/images/games/genshin-impact.png",
     description: "Petualangan open-world RPG HoYoverse. Top-up Genesis Crystal & Welkin Moon.",
     required_fields: [
       { field_name: "user_id", label: "UID", placeholder: "Masukkan UID Genshin", type: "text" },
@@ -121,8 +121,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Valorant",
     slug: "valorant",
     category: "pc",
-    image_url: "/images/games/valorant.svg",
-    banner_url: "/images/games/valorant.svg",
+    image_url: "/images/games/valorant.png",
+    banner_url: "/images/games/valorant.png",
     description: "FPS taktis dari Riot Games. Top-up Valorant Points (VP) instan dan resmi.",
     required_fields: [
       { field_name: "riot_id", label: "Riot ID", placeholder: "Nama#TAG (contoh: Player#1234)", type: "text" },
@@ -135,8 +135,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Honkai: Star Rail",
     slug: "honkai-star-rail",
     category: "mobile",
-    image_url: "/images/games/honkai-star-rail.svg",
-    banner_url: "/images/games/honkai-star-rail.svg",
+    image_url: "/images/games/honkai-star-rail.png",
+    banner_url: "/images/games/honkai-star-rail.png",
     description: "RPG strategi luar angkasa HoYoverse. Top-up Oneiric Shard & Express Pass.",
     required_fields: [
       { field_name: "user_id", label: "UID", placeholder: "Masukkan UID Star Rail", type: "text" },
@@ -150,8 +150,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Honor of Kings",
     slug: "honor-of-kings",
     category: "mobile",
-    image_url: "/images/games/honor-of-kings.svg",
-    banner_url: "/images/games/honor-of-kings.svg",
+    image_url: "/images/games/honor-of-kings.png",
+    banner_url: "/images/games/honor-of-kings.png",
     description: "MOBA 5v5 kompetitif TiMi Studio! Top-up Tokens Honor of Kings murah & resmi.",
     required_fields: [
       { field_name: "user_id", label: "Player ID", placeholder: "Masukkan Player ID", type: "text" },
@@ -164,8 +164,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Call of Duty: Mobile",
     slug: "call-of-duty-mobile",
     category: "mobile",
-    image_url: "/images/games/call-of-duty-mobile.svg",
-    banner_url: "/images/games/call-of-duty-mobile.svg",
+    image_url: "/images/games/call-of-duty-mobile.png",
+    banner_url: "/images/games/call-of-duty-mobile.png",
     description: "Game FPS multiplayer & battle royale penuh aksi! Top-up CP CODM Garena instan.",
     required_fields: [
       { field_name: "user_id", label: "OpenID", placeholder: "Masukkan OpenID CODM", type: "text" },
@@ -178,8 +178,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Clash of Clans",
     slug: "clash-of-clans",
     category: "mobile",
-    image_url: "/images/games/clash-of-clans.svg",
-    banner_url: "/images/games/clash-of-clans.svg",
+    image_url: "/images/games/clash-of-clans.png",
+    banner_url: "/images/games/clash-of-clans.png",
     description: "Bangun desa dan pimpin klan! Top-up Gems dan Gold Pass Clash of Clans resmi.",
     required_fields: [
       { field_name: "user_id", label: "Player Tag", placeholder: "Contoh: #2PP8890", type: "text" },
@@ -192,8 +192,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Arena of Valor (AOV)",
     slug: "arena-of-valor",
     category: "mobile",
-    image_url: "/images/games/arena-of-valor.svg",
-    banner_url: "/images/games/arena-of-valor.svg",
+    image_url: "/images/games/arena-of-valor.png",
+    banner_url: "/images/games/arena-of-valor.png",
     description: "Pertarungan MOBA 5v5 klasik! Top-up Vouchers AOV dengan pengiriman otomatis.",
     required_fields: [
       { field_name: "user_id", label: "OpenID", placeholder: "Masukkan OpenID AOV", type: "text" },
@@ -206,8 +206,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Point Blank",
     slug: "point-blank",
     category: "pc",
-    image_url: "/images/games/point-blank.svg",
-    banner_url: "/images/games/point-blank.svg",
+    image_url: "/images/games/point-blank.png",
+    banner_url: "/images/games/point-blank.png",
     description: "Game FPS legendaris Indonesia! Top-up PB Cash Zepetto cepat dan otomatis.",
     required_fields: [
       { field_name: "user_id", label: "ID Zepetto", placeholder: "Masukkan ID Zepetto", type: "text" },
@@ -220,8 +220,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Steam Wallet (IDR)",
     slug: "steam-wallet",
     category: "voucher",
-    image_url: "/images/games/steam-wallet.svg",
-    banner_url: "/images/games/steam-wallet.svg",
+    image_url: "/images/games/steam-wallet.png",
+    banner_url: "/images/games/steam-wallet.png",
     description: "Voucher Steam Wallet Code Indonesia resmi untuk membeli ribuan game PC di Steam.",
     required_fields: [
       { field_name: "user_id", label: "No. WhatsApp / Email", placeholder: "Untuk pengiriman kode voucher", type: "text" },
@@ -234,8 +234,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Google Play Gift Card",
     slug: "google-play",
     category: "voucher",
-    image_url: "/images/games/google-play.svg",
-    banner_url: "/images/games/google-play.svg",
+    image_url: "/images/games/google-play.png",
+    banner_url: "/images/games/google-play.png",
     description: "Voucher Google Play resmi region Indonesia untuk game, aplikasi, dan langganan.",
     required_fields: [
       { field_name: "user_id", label: "No. WhatsApp / Email", placeholder: "Untuk pengiriman kode voucher", type: "text" },
@@ -248,8 +248,8 @@ export const DEMO_GAMES: DemoGame[] = [
     name: "Garena Shells",
     slug: "garena-shells",
     category: "voucher",
-    image_url: "/images/games/garena-shells.svg",
-    banner_url: "/images/games/garena-shells.svg",
+    image_url: "/images/games/garena-shells.png",
+    banner_url: "/images/games/garena-shells.png",
     description: "Voucher resmi Garena Shells yang bisa ditukarkan untuk berbagai game Garena.",
     required_fields: [
       { field_name: "user_id", label: "No. WhatsApp / Email", placeholder: "Untuk pengiriman kode voucher", type: "text" },
@@ -368,7 +368,7 @@ if (!globalForDemo.demoOrders) {
     games: {
       name: "Mobile Legends: Bang Bang",
       slug: "mobile-legends",
-      image_url: "/images/games/mobile-legends.svg",
+      image_url: "/images/games/mobile-legends.png",
     },
     products: {
       name: "86 Diamonds",
@@ -402,7 +402,7 @@ if (!globalForDemo.demoOrders) {
     games: {
       name: "Roblox",
       slug: "roblox",
-      image_url: "/images/games/roblox.svg",
+      image_url: "/images/games/roblox.png",
     },
     products: {
       name: "400 Robux",
