@@ -1,0 +1,487 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@layer base {
+  * {
+    @apply border-orange-200/80 dark:border-autumn-700/80;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface-50 dark:bg-autumn-950 text-stone-900 dark:text-orange-50 font-body antialiased selection:bg-orange-200 selection:text-orange-950 dark:selection:bg-orange-500/40 dark:selection:text-white;
+    /* Clean crisp pixel paper grid matching Pixo Autumn reference */
+    background-image:
+      linear-gradient(rgba(120, 53, 15, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(120, 53, 15, 0.045) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .dark body {
+    background-image:
+      linear-gradient(rgba(251, 146, 60, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(251, 146, 60, 0.05) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
+
+@layer components {
+  .terra-panel {
+    @apply bg-white/95 dark:bg-autumn-900/95 backdrop-blur-sm border border-orange-200/90 dark:border-autumn-700 rounded-2xl shadow-soft transition-all duration-300;
+  }
+
+  .terra-panel-hover {
+    @apply terra-panel hover:-translate-y-1.5 hover:shadow-soft-md hover:border-brand-400 dark:hover:border-brand-400/70;
+  }
+
+  .terra-slot {
+    @apply bg-orange-50/70 dark:bg-autumn-850/90 border border-orange-200/80 dark:border-autumn-700 rounded-xl transition-all duration-200;
+  }
+
+  .terra-slot-active {
+    @apply bg-gradient-to-br from-orange-50 to-amber-50 dark:from-brand-500/20 dark:to-amber-500/20 border-2 border-brand-500 dark:border-brand-400 rounded-xl shadow-sm;
+  }
+
+  .terra-input {
+    @apply w-full px-4 py-2.5 font-body text-sm text-stone-900 dark:text-orange-50 bg-white dark:bg-autumn-850
+           border border-orange-200 dark:border-autumn-700 rounded-xl
+           placeholder:text-stone-400 dark:placeholder:text-orange-200/40
+           focus:outline-none focus:ring-4 focus:ring-brand-500/15 focus:border-brand-500 dark:focus:border-brand-400
+           transition-all duration-200;
+  }
+
+  .progress-bar-track {
+    @apply h-3 bg-orange-100 dark:bg-autumn-850 border border-orange-200 dark:border-autumn-700 rounded-full overflow-hidden p-0.5;
+  }
+
+  .progress-bar-fill {
+    @apply h-full rounded-full transition-all duration-700 ease-out bg-gradient-to-r from-brand-500 via-amber-500 to-emerald-500;
+    background-size: 200% 100%;
+    animation: shimmer 2.5s linear infinite;
+  }
+}
+
+/* Walking Fox Animation along the Autumn ground */
+@keyframes fox-patrol {
+  0% {
+    left: 72%;
+    transform: scaleX(1) translateY(0px);
+  }
+  12% {
+    transform: scaleX(1) translateY(-3px);
+  }
+  24% {
+    transform: scaleX(1) translateY(0px);
+  }
+  36% {
+    transform: scaleX(1) translateY(-3px);
+  }
+  47% {
+    left: 16%;
+    transform: scaleX(1) translateY(0px);
+  }
+  50% {
+    left: 16%;
+    transform: scaleX(-1) translateY(0px);
+  }
+  62% {
+    transform: scaleX(-1) translateY(-3px);
+  }
+  74% {
+    transform: scaleX(-1) translateY(0px);
+  }
+  86% {
+    transform: scaleX(-1) translateY(-3px);
+  }
+  97% {
+    left: 72%;
+    transform: scaleX(-1) translateY(0px);
+  }
+  100% {
+    left: 72%;
+    transform: scaleX(1) translateY(0px);
+  }
+}
+
+.animate-fox-patrol {
+  animation: fox-patrol 18s linear infinite;
+}
+
+@keyframes fox-step-a {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  25% {
+    transform: translateY(-1.5px) translateX(-1px);
+  }
+  50% {
+    transform: translateY(0px) translateX(0px);
+  }
+  75% {
+    transform: translateY(0.5px) translateX(1px);
+  }
+}
+
+@keyframes fox-step-b {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+  }
+  25% {
+    transform: translateY(0.5px) translateX(1px);
+  }
+  50% {
+    transform: translateY(0px) translateX(0px);
+  }
+  75% {
+    transform: translateY(-1.5px) translateX(-1px);
+  }
+}
+
+@keyframes fox-tail-wag {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-1px);
+  }
+}
+
+.fox-leg-a {
+  animation: fox-step-a 0.5s steps(2, end) infinite;
+}
+
+.fox-leg-b {
+  animation: fox-step-b 0.5s steps(2, end) infinite;
+}
+
+.fox-tail {
+  animation: fox-tail-wag 0.6s ease-in-out infinite;
+}
+
+@keyframes tree-rustle {
+  0%, 100% { transform: rotate(0deg) translateY(0); }
+  20% { transform: rotate(-2.4deg) translateY(-1px); }
+  50% { transform: rotate(2.2deg) translateY(0); }
+  80% { transform: rotate(-1.2deg) translateY(-1px); }
+}
+
+.animate-tree-rustle {
+  transform-origin: bottom center;
+  animation: tree-rustle 0.65s ease-in-out;
+}
+
+@keyframes leaf-drop {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(56px) rotate(180deg); opacity: 0; }
+}
+
+.animate-leaf-drop {
+  animation: leaf-drop 1.4s ease-in forwards;
+  image-rendering: pixelated;
+}
+
+@keyframes fox-hop {
+  0%, 100% { margin-bottom: 0; }
+  40% { margin-bottom: 18px; }
+  70% { margin-bottom: 6px; }
+}
+
+.animate-fox-hop {
+  animation: fox-hop 0.48s cubic-bezier(0.34, 1.45, 0.64, 1);
+}
+
+@keyframes heart-pop {
+  0% { transform: translate(-50%, 0) scale(0.4); opacity: 1; }
+  100% { transform: translate(-50%, -18px) scale(1.2); opacity: 0; }
+}
+
+.animate-heart-pop {
+  animation: heart-pop 0.8s ease-out forwards;
+}
+
+/* Interactive Cave & Autumn Pixel Animations */
+@keyframes lantern-sway {
+  0%, 100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+
+.animate-lantern-sway {
+  transform-origin: top center;
+  animation: lantern-sway 4.2s ease-in-out infinite;
+}
+
+@keyframes maple-fall {
+  0% {
+    transform: translateY(-20px) translateX(0px) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.85;
+  }
+  50% {
+    transform: translateY(420px) translateX(28px) rotate(160deg);
+    opacity: 0.8;
+  }
+  90% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(860px) translateX(-18px) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+.animate-maple-fall {
+  animation: maple-fall 13s linear infinite;
+  image-rendering: pixelated;
+}
+
+/* Orange Cat patrolling back and forth on the Cave Floor */
+@keyframes cat-patrol {
+  0% {
+    left: 22%;
+    transform: scaleX(-1) translateY(0px);
+  }
+  12% {
+    transform: scaleX(-1) translateY(-4px);
+  }
+  24% {
+    transform: scaleX(-1) translateY(0px);
+  }
+  36% {
+    transform: scaleX(-1) translateY(-4px);
+  }
+  47% {
+    left: 68%;
+    transform: scaleX(-1) translateY(0px);
+  }
+  50% {
+    left: 68%;
+    transform: scaleX(1) translateY(0px);
+  }
+  62% {
+    transform: scaleX(1) translateY(-4px);
+  }
+  74% {
+    transform: scaleX(1) translateY(0px);
+  }
+  86% {
+    transform: scaleX(1) translateY(-4px);
+  }
+  97% {
+    left: 22%;
+    transform: scaleX(1) translateY(0px);
+  }
+  100% {
+    left: 22%;
+    transform: scaleX(-1) translateY(0px);
+  }
+}
+
+.animate-cat-patrol {
+  animation: cat-patrol 16s linear infinite;
+}
+
+.animate-cat-patrol:hover {
+  animation-play-state: paused;
+}
+
+/* Gentle RPG-style idle breathing / bobbing for Brown Cat & Squirrel */
+@keyframes pixel-idle {
+  0%, 100% {
+    transform: translateY(0px) scaleY(1);
+  }
+  50% {
+    transform: translateY(-3px) scaleY(1.03);
+  }
+}
+
+.animate-pixel-idle {
+  animation: pixel-idle 2.4s steps(2, end) infinite;
+}
+
+@keyframes squirrel-idle {
+  0%, 70%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  80% {
+    transform: translateY(-6px) rotate(-3deg);
+  }
+  90% {
+    transform: translateY(0px) rotate(2deg);
+  }
+}
+
+.animate-squirrel-idle {
+  animation: squirrel-idle 3.6s ease-in-out infinite;
+}
+
+@keyframes spore-float {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px);
+    opacity: 0.4;
+  }
+  50% {
+    transform: translateY(-16px) translateX(6px);
+    opacity: 0.95;
+  }
+}
+
+.animate-spore-float {
+  animation: spore-float 4s ease-in-out infinite;
+}
+
+/* Pixel Minecart rolling back & forth along cave rails */
+@keyframes minecart-roll {
+  0% {
+    left: 12%;
+    transform: translateY(0px);
+  }
+  25% {
+    transform: translateY(-1px);
+  }
+  48% {
+    left: 74%;
+    transform: translateY(0px);
+  }
+  50% {
+    left: 74%;
+    transform: translateY(0px);
+  }
+  75% {
+    transform: translateY(-1px);
+  }
+  98% {
+    left: 12%;
+    transform: translateY(0px);
+  }
+  100% {
+    left: 12%;
+    transform: translateY(0px);
+  }
+}
+
+.animate-minecart-roll {
+  animation: minecart-roll 22s linear infinite;
+}
+
+.animate-minecart-roll:hover {
+  animation-play-state: paused;
+}
+
+@keyframes diamond-twinkle {
+  0%, 100% {
+    opacity: 0.75;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+}
+
+.animate-diamond-twinkle {
+  animation: diamond-twinkle 2s ease-in-out infinite;
+}
+
+@keyframes pixel-hop {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+  }
+  35% {
+    transform: translateY(-10px) scale(1.06);
+  }
+  65% {
+    transform: translateY(-3px) scale(0.98);
+  }
+}
+
+.animate-pixel-hop {
+  animation: pixel-hop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes candle-glow {
+  0%, 100% {
+    opacity: 0.65;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.95;
+    transform: scale(1.12);
+  }
+}
+
+  .animate-candle-glow {
+    animation: candle-glow 2.2s ease-in-out infinite;
+  }
+
+  /* Pixel-stepped notched container & RPG bevel utilities */
+  .pixel-notch-card {
+    clip-path: polygon(
+      6px 0,
+      calc(100% - 6px) 0,
+      100% 6px,
+      100% calc(100% - 6px),
+      calc(100% - 6px) 100%,
+      6px 100%,
+      0 calc(100% - 6px),
+      0 6px
+    );
+  }
+
+  .pixel-notch-lg {
+    clip-path: polygon(
+      12px 0,
+      calc(100% - 12px) 0,
+      100% 12px,
+      100% calc(100% - 12px),
+      calc(100% - 12px) 100%,
+      12px 100%,
+      0 calc(100% - 12px),
+      0 12px
+    );
+  }
+
+  @keyframes torch-sweep {
+    0% {
+      transform: translateX(-140%) skewX(-18deg);
+    }
+    100% {
+      transform: translateX(240%) skewX(-18deg);
+    }
+  }
+
+  .group:hover .animate-torch-sweep {
+    animation: torch-sweep 0.85s ease-out;
+  }
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FDBA74;
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #7C2D12;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #F97316;
+}
